@@ -27,7 +27,7 @@ joblib
 decord
 iopath
 tensorboard
-gradio==5.17.1
+gradio==5.31.0
 hydra-core
 omegaconf
 pydantic==2.10.6
